@@ -1,0 +1,1 @@
+{"name":"nightfall-blocks-inner","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node build.mjs"},"devDependencies":{"@ugreen-nas/builder-open":"0.0.14","@ugreen-nas/core":"1.7.42","vite":"7.3.8"},"appId":"com.personal.nightfall.blocks","author":"Bot","description":"魔法方块"}

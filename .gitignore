@@ -1,0 +1,13 @@
+/build/
+/inner/node_modules/
+/inner/dist/
+/inner/.stage-*/
+/release/
+/evidence/
+/.botpc-coordination/runtime/
+/.botpc-coordination/tasks/
+__pycache__/
+/docs/submission/
+/package/review_materials.py
+*-submission.zip
+*上架资料*.zip

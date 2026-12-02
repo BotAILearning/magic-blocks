@@ -1,0 +1,42 @@
+spec_version: "2.1"
+app_id: com.personal.nightfall.blocks
+version: "1.0.0"
+support_arch: [amd64, arm64]
+product_series: [nasync]
+supports: [app, pc]
+tag_types: [media]
+start_cmd: bin/nightfall
+dynamic_port:
+  - key: http
+    protocol: tcp
+    scope: all
+    inject:
+      - type: env
+        name: APP_HTTP_PORT
+open_type: inner
+depend_fw_version: "1.18.0.0000"
+privacy_policy_link:
+  - https://botailearning.github.io/magic-blocks/privacy.html
+technical_support_link:
+  - https://botailearning.github.io/magic-blocks/support.html
+license_agreement_link:
+  - https://botailearning.github.io/magic-blocks/licenses.html
+source_code_link:
+  - https://github.com/BotAILearning/magic-blocks
+  - https://ziglang.org/download/0.15.2/zig-0.15.2.tar.xz
+  - https://registry.npmjs.org/@ugreen-nas/core/-/core-1.7.42.tgz
+i18n:
+  en-US:
+    name: Magic Blocks
+    description: Fit pastel pieces together in a fairytale castle. Fill a row to clear it and score points. Preview the next piece or hold the current one while you look for a better fit. Every ten cleared rows increases the level and the falling speed. Play with arrow keys and the space bar on a computer, or use on-screen buttons and swipe gestures on a phone. Return to the same browser or client to resume your saved game and try to beat your local high score.
+    author: Bot
+    publisher: Bot
+    official: https://qiapp.online/
+    publisher_link: https://qiapp.online/
+  zh-CN:
+    name: 魔法方块
+    description: 在童话城堡里，把陆续落下的马卡龙色方块拼成完整的一行，就能消除这一行并得分。你可以查看下一块的形状，或把当前方块暂存起来，为之后的空位做准备。每消除十行就会升一级，方块的下落速度也会加快。在电脑上用方向键移动和旋转，按空格键让方块直接落底；在手机上可以使用触屏按钮和滑动手势。当前对局和最高分保存在当前浏览器或客户端，下次从同一入口打开即可继续。
+    author: Bot
+    publisher: Bot
+    official: https://qiapp.online/
+    publisher_link: https://qiapp.online/
